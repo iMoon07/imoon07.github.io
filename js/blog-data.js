@@ -18,13 +18,25 @@ const myProjects = [
     id: "access-control-portswigger",
     title: "Access Control — PortSwigger Web Security Academy",
     category: "web-security",
-    tags: ["access-control", "privilege-escalation", "portswigger", "web-security"],
+    tags: ["access-control", "privilege-escalation", "portswigger"],
     publishedDate: "2026-11-25",
     publishedTime: "13:40",
     rawUrl:
       "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/Access-Control/access-control-id.md",
     repoUrl:
       "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/Access-Control",
+  },
+  {
+    id: "file-upload-portswigger",
+    title: "File Upload Vulnerabilities — PortSwigger Web Security Academy",
+    category: "web-security",
+    tags: ["file-upload", "webshell", "portswigger"],
+    publishedDate: "2026-12-05",
+    publishedTime: "14:00",
+    rawUrl:
+      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/File-Upload-Vulnerabilities/file-upload-id.md",
+    repoUrl:
+      "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/File-Upload-Vulnerabilities",
   },
   {
     id: "sql-injection-portswigger",
