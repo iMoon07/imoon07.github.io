@@ -54,7 +54,7 @@ const myProjects = [
     id: "nosql-injection-portswigger",
     title: "NoSQL Injection — PortSwigger Web Security Academy",
     category: "web-security",
-    tags: ["nosql-injection", "portswigger", "mongodb", "database"],
+    tags: ["nosql-injection", "portswigger", "mongodb"],
     publishedDate: "2026-11-12",
     publishedTime: "19:00",
     rawUrl:
