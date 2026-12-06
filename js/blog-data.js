@@ -39,6 +39,18 @@ const myProjects = [
       "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/File-Upload-Vulnerabilities",
   },
   {
+    id: "os-command-injection-portswigger",
+    title: "OS Command Injection — PortSwigger Web Security Academy",
+    category: "web-security",
+    tags: ["os-command-injection", "shell-injection", "portswigger"],
+    publishedDate: "2026-12-06",
+    publishedTime: "18:30",
+    rawUrl:
+      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/OS-Command-Injection/os-command-injection-id.md",
+    repoUrl:
+      "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/OS-Command-Injection",
+  },
+  {
     id: "sql-injection-portswigger",
     title: "SQL Injection — PortSwigger Web Security Academy",
     category: "web-security",
