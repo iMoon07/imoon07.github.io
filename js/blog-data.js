@@ -27,6 +27,18 @@ const myProjects = [
       "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/Access-Control",
   },
   {
+    id: "path-traversal-portswigger",
+    title: "Path Traversal — PortSwigger Web Security Academy",
+    category: "web-security",
+    tags: ["path-traversal", "portswigger", "web-security"],
+    publishedDate: "2026-12-08",
+    publishedTime: "08:30",
+    rawUrl:
+      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/Path-Traversal/path-traversal-id.md",
+    repoUrl:
+      "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/Path-Traversal",
+  },
+  {
     id: "file-upload-portswigger",
     title: "File Upload Vulnerabilities — PortSwigger Web Security Academy",
     category: "web-security",
