@@ -7,8 +7,8 @@ const myProjects = [
     title: "Server-Side Request Forgery (SSRF) — PortSwigger Web Security Academy",
     category: "web-security",
     tags: ["ssrf", "server-side-request-forgery", "portswigger"],
-    publishedDate: "2026-11-25",
-    publishedTime: "13:40",
+    publishedDate: "2026-12-08",
+    publishedTime: "19:50",
     rawUrl:
       "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/Server-Side-Request-Forgery-SSRF-Attacks/ssrf-id.md",
     repoUrl:
