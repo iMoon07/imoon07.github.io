@@ -44,7 +44,7 @@ const myProjects = [
     category: "web-security",
     tags: ["portswigger", "path-traversal", "web-security"],
     publishedDate: "2026-12-08",
-    publishedTime: "08:30",
+    publishedTime: "08:29",
     rawUrl:
       "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/Path-Traversal/path-traversal-id.md",
     repoUrl:
