@@ -2295,7 +2295,8 @@ function rewriteMarkdown(text, basePath) {
         return `![${alt}](${basePath}${path.replace(/^\.\//, '')})`;
     });
 
-    text = text.replace(/<img([^>]*?)src=["'](?!https?:|data:)([^"']+)["']/gi, (match, attrs, path) => {
+    text = text.replace(/(```[\s\S]*?```|~~~[\s\S]*?~~~)|<img([^>]*?)src=["'](?!https?:|data:)([^"']+)["']/gi, (match, code, attrs, path) => {
+        if (code) return code;
         return `<img${attrs}src="${basePath}${path.replace(/^\.\//, '')}"`;
     });
 
