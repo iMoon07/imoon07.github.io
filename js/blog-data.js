@@ -30,7 +30,7 @@ const myProjects = [
     id: "path-traversal-portswigger",
     title: "Path Traversal — PortSwigger Web Security Academy",
     category: "web-security",
-    tags: ["path-traversal", "portswigger", "web-security"],
+    tags: ["portswigger", "path-traversal", "web-security"],
     publishedDate: "2026-12-08",
     publishedTime: "08:30",
     rawUrl:
