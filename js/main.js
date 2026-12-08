@@ -118,21 +118,31 @@ async function fetchProjectData(project) {
         project.displayDateId = baseDate ? formatterId.format(new Date(baseDate)) : "Tanggal Tidak Diketahui";
 
         
-        let foundImgUrl = null;
-        let allImages = [];
-        const htmlImgRegex = /<img[^>]*src=["']([^"']+)["']/gi;
-        let match;
-        while ((match = htmlImgRegex.exec(idData.text)) !== null) { allImages.push(match[1]); }
-        const mdImgRegex = /!\[[^\]]*\]\(([^)]+)\)/gi;
-        while ((match = mdImgRegex.exec(idData.text)) !== null) { allImages.push(match[1]); }
+    let foundImgUrl = null;
+    let allImages = [];
 
-        for (let img of allImages) {
-            let lowerImg = img.toLowerCase();
-            if (!lowerImg.includes('shields.io') && !lowerImg.includes('badge') && !lowerImg.includes('actions/workflows') && !lowerImg.includes('travis-ci')) {
-                foundImgUrl = img;
-                break;
-            }
+    const mdImgRegex = /!\[[^\]]*\]\\?\((.*?)\\?\)/gi;
+    let match;
+
+    while ((match = mdImgRegex.exec(idData.text)) !== null) {
+        allImages.push(match[1]);
+    }
+
+    const htmlImgRegex = /<img[^>]*src=["']([^"']+)["']/gi;
+
+    while ((match = htmlImgRegex.exec(idData.text)) !== null) {
+        if (!match[1].startsWith('/loadImage')) {
+            allImages.push(match[1]);
         }
+    }
+
+    for (let img of allImages) {
+        let lowerImg = img.toLowerCase();
+        if (!lowerImg.includes('shields.io') && !lowerImg.includes('badge') && !lowerImg.includes('actions/workflows') && !lowerImg.includes('travis-ci')) {
+            foundImgUrl = img;
+            break;
+        }
+    }
         
         if (foundImgUrl && !foundImgUrl.startsWith('http')) {
             let basePath = project.rawUrl.substring(0, project.rawUrl.lastIndexOf('/') + 1);
