@@ -3,6 +3,18 @@
 // Blog posts manifest (used by blog.html, read.html?post=). Add/edit entries here.
 const myProjects = [
   {
+    id: "server-side-request-forgery-ssrf-portswigger",
+    title: "Server-Side Request Forgery (SSRF) — PortSwigger Web Security Academy",
+    category: "web-security",
+    tags: ["ssrf", "server-side-request-forgery", "portswigger"],
+    publishedDate: "2026-11-25",
+    publishedTime: "13:40",
+    rawUrl:
+      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/Server-Side-Request-Forgery-SSRF-Attacks/ssrf-id.md",
+    repoUrl:
+      "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/Server-Side-Request-Forgery-SSRF-Attacks",
+  },
+  {
     id: "authentication-vulnerabilities-portswigger",
     title: "Authentication Vulnerabilities — PortSwigger Web Security Academy",
     category: "web-security",
