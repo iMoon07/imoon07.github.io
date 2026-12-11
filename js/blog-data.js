@@ -10,7 +10,7 @@ const myProjects = [
     publishedDate: "2026-12-09",
     publishedTime: "08:30",
     rawUrl:
-      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/Server-Side-Request-Forgery-SSRF-Attacks/ssrf-id.md",
+      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/Server-Side-Request-Forgery-SSRF-Attacks/ssrf-en.md",
     repoUrl:
       "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/Server-Side-Request-Forgery-SSRF-Attacks",
   },
@@ -22,7 +22,7 @@ const myProjects = [
     publishedDate: "2026-11-17",
     publishedTime: "08:30",
     rawUrl:
-      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/Authentication-Vulnerabilities/authentication-vulnerabilities-id.md",
+      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/Authentication-Vulnerabilities/authentication-vulnerabilities-en.md",
     repoUrl:
       "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/Authentication-Vulnerabilities",
   },
@@ -34,7 +34,7 @@ const myProjects = [
     publishedDate: "2026-11-25",
     publishedTime: "13:40",
     rawUrl:
-      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/Access-Control/access-control-id.md",
+      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/Access-Control/access-control-en.md",
     repoUrl:
       "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/Access-Control",
   },
@@ -46,7 +46,7 @@ const myProjects = [
     publishedDate: "2026-12-08",
     publishedTime: "08:29",
     rawUrl:
-      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/Path-Traversal/path-traversal-id.md",
+      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/Path-Traversal/path-traversal-en.md",
     repoUrl:
       "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/Path-Traversal",
   },
@@ -58,7 +58,7 @@ const myProjects = [
     publishedDate: "2026-12-05",
     publishedTime: "14:00",
     rawUrl:
-      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/File-Upload-Vulnerabilities/file-upload-id.md",
+      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/File-Upload-Vulnerabilities/file-upload-en.md",
     repoUrl:
       "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/File-Upload-Vulnerabilities",
   },
@@ -70,7 +70,7 @@ const myProjects = [
     publishedDate: "2026-12-06",
     publishedTime: "18:30",
     rawUrl:
-      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/OS-Command-Injection/os-command-injection-id.md",
+      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/OS-Command-Injection/os-command-injection-en.md",
     repoUrl:
       "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/OS-Command-Injection",
   },
@@ -82,7 +82,7 @@ const myProjects = [
     publishedDate: "2026-10-30",
     publishedTime: "22:40",
     rawUrl:
-      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/SQL-Injection/sql-injection-id.md",
+      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/SQL-Injection/sql-injection-en.md",
     repoUrl:
       "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/SQL-Injection",
   },
@@ -94,7 +94,7 @@ const myProjects = [
     publishedDate: "2026-11-12",
     publishedTime: "19:00",
     rawUrl:
-      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/NoSQL-Injection/nosql-injection-id.md",
+      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/NoSQL-Injection/nosql-injection-en.md",
     repoUrl:
       "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/NoSQL-Injection",
   },
@@ -109,18 +109,6 @@ const myProjects = [
       "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/burpsuite-community/Setup-Burpsuite-Community-id.md",
     repoUrl:
       "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/burpsuite-community",
-  },
-  {
-    id: "server-single-tier-stack",
-    title: "Server Single-Tier Stack",
-    category: "foundations",
-    tags: ["server-architecture", "single-tier", "linux-server"],
-    publishedDate: "2026-10-25",
-    publishedTime: "19:00",
-    rawUrl:
-      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Experiments/foundations/server-architecture/server-single-tier-stack-id.md",
-    repoUrl:
-      "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Experiments/foundations/server-architecture",
   },
   {
     id: "webshell-reverse-shell",
@@ -279,65 +267,6 @@ const myProjects = [
       "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Experiments/linux-post-exploitation/POST-EXPLOITATION-ENUMERATION/post-exploitation-enum-id.md",
     repoUrl:
       "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Experiments/linux-post-exploitation/POST-EXPLOITATION-ENUMERATION",
-  },
-  {
-    id: "trace-network-basic",
-    title: "Basic Network Tracing: TCP dan UDP",
-    category: "blackhat-python-books",
-    tags: ["python", "network-tracing", "tcp-udp"],
-    publishedDate: "2026-06-19",
-    publishedTime: "19:00",
-    rawUrl:
-      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Experiments/network-security/trace-network-basic/trace-network-basic-id.md",
-    repoUrl:
-      "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Experiments/network-security/trace-network-basic",
-  },
-  {
-    id: "ssh-client-server-python",
-    title: "SSH Client-Server Experiments with Python Paramiko",
-    category: "blackhat-python-books",
-    tags: ["python", "ssh", "paramiko"],
-    publishedDate: "2026-06-16",
-    publishedTime: "19:00",
-    rawUrl:
-      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Experiments/network-security/ssh-network-basic/ssh-client-server-python-id.md",
-    repoUrl:
-      "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Experiments/network-security/ssh-network-basic",
-  },
-  {
-    id: "build-tcp-udp-proxy-lab",
-    title: "TCP & UDP Proxy Lab — Analisis Traffic FTP",
-    category: "blackhat-python-books",
-    tags: ["python", "tcp-udp", "traffic-analysis"],
-    publishedDate: "2026-06-13",
-    publishedTime: "19:00",
-    rawUrl:
-      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Experiments/network-security/proxy-network-basic/build-tcp-udp-proxy-lab-id.md",
-    repoUrl:
-      "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Experiments/network-security/proxy-network-basic",
-  },
-  {
-    id: "network-hacking-basic",
-    title: "Socket Programming Experiments with Python",
-    category: "blackhat-python-books",
-    tags: ["python", "socket-programming", "network-programming"],
-    publishedDate: "2026-06-10",
-    publishedTime: "19:00",
-    rawUrl:
-      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Experiments/network-security/network-hacking-basic/network-hacking-basic-id.md",
-    repoUrl:
-      "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Experiments/network-security/network-hacking-basic",
-  },
-  {
-    id: "moon-ecosystem",
-    title: "My Assistant AI-Local 🌙Moon Toolkit",
-    category: "experiments",
-    tags: ["artificial-intelligence", "local-assistant", "developer-toolkit"],
-    publishedDate: "2025-06-01",
-    publishedTime: "19:00",
-    rawUrl:
-      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Experiments/tools/MoonAI-TOOLKIT/moon-ecosystem-id.md",
-    repoUrl: "https://github.com/iMoon07/MoonAI-Toolkit",
   },
   {
     id: "owasp-lab-toolkit",
