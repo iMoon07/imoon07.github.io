@@ -99,6 +99,18 @@ const myProjects = [
       "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/NoSQL-Injection",
   },
   {
+    id: "server-side-template-injection-portswigger",
+    title: "Server-Side Template Injection — PortSwigger Web Security Academy",
+    category: "web-security",
+    tags: ["ssti", "server-side-template-injection", "portswigger"],
+    publishedDate: "2026-12-11",
+    publishedTime: "08:30",
+    rawUrl:
+      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/Server-Side-Template-Injection-SSTI-Attacks/ssti-en.md",
+    repoUrl:
+      "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/Server-Side-Template-Injection-SSTI-Attacks",
+  },
+  {
     id: "setup-burpsuite-community",
     title: "How to Setup Burpsuite Community in Browser",
     category: "tools",
