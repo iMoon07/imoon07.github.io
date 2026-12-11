@@ -1992,14 +1992,18 @@ function thumbnailPlaceholder(label) {
 }
 
 /* Satu sumber untuk URL raw yang sadar bahasa: rawUrlEn menang untuk non-id,
-   kalau tidak ada, -id.md -> -<lang>.md. Dipakai thumbnail dan artikel supaya
-   keduanya tidak pernah menunjuk file yang berbeda. */
+   kalau tidak ada, -id.md / -en.md -> -<lang>.md. Dipakai thumbnail dan artikel
+   supaya keduanya tidak pernah menunjuk file yang berbeda. Jika URL sudah punya
+   akhiran bahasa yang target, biarkan apa adanya supaya tidak double suffix
+   (contoh: ssrf-en.md + lang=en tetap ssrf-en.md, bukan ssrf-en-en.md). */
 function articleSourceUrl(project) {
     if (!project || !project.rawUrl) return null;
     if (ARTICLE_LANG === 'id') return project.rawUrl;
     if (project.rawUrlEn) return project.rawUrlEn;
-    if (project.rawUrl.endsWith('-id.md')) return project.rawUrl.replace('-id.md', `-${ARTICLE_LANG}.md`);
-    return project.rawUrl.replace(/\.md$/, `-${ARTICLE_LANG}.md`);
+    const targetSuffix = `-${ARTICLE_LANG}.md`;
+    if (project.rawUrl.endsWith(targetSuffix)) return project.rawUrl;
+    const base = project.rawUrl.replace(/(?:-[a-z]{2})?\.md$/i, '.md');
+    return base.replace(/\.md$/, targetSuffix);
 }
 
 function loadThumbnail(project) {
@@ -2178,9 +2182,7 @@ function injectGiscus(repoUrl) {
 
     if (typeof myProjects !== 'undefined') {
         const project = myProjects.find(item => {
-            const derived = item.rawUrlEn || (item.rawUrl
-                ? (item.rawUrl.endsWith('-id.md') ? item.rawUrl.replace('-id.md', `-${ARTICLE_LANG}.md`) : item.rawUrl.replace('.md', `-${ARTICLE_LANG}.md`))
-                : null);
+            const derived = articleSourceUrl(item);
             return item.rawUrl === repoUrl || derived === repoUrl;
         });
 
