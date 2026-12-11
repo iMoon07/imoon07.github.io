@@ -33,6 +33,16 @@ let searchTimer = 0;
 /* ---------------------------------------------------------------- project data
    Ambil metadata satu artikel: tanggal commit, bahasa, jumlah baca.
    Fetch one article metadata: commit date, language, reading time. */
+
+// Derive the English-language raw URL from the source URL, avoiding double
+// language suffixes (e.g. ssrf-en.md stays ssrf-en.md, not ssrf-en-en.md).
+function deriveEnUrl(rawUrl) {
+    if (!rawUrl) return null;
+    const targetSuffix = '-en.md';
+    if (rawUrl.endsWith(targetSuffix)) return rawUrl;
+    const base = rawUrl.replace(/(?:-[a-z]{2})?\.md$/i, '.md');
+    return base.replace(/\.md$/, targetSuffix);
+}
 async function fetchProjectData(project) {
     // STRICT: Skip project yang tidak punya id
     if (!project || !project.id || typeof project.id !== 'string' || project.id.trim() === '') {
@@ -51,6 +61,8 @@ async function fetchProjectData(project) {
 
         try {
             const response = await fetch(url, { signal: controller.signal });
+            // Jangan tangkap halaman error GitHub (404 dll) sebagai konten artikel.
+            if (!response.ok) return null;
             const text = await response.text();
             
             const lastModified = response.headers.get('Last-Modified');
@@ -101,7 +113,7 @@ async function fetchProjectData(project) {
     };
 
     const idData = await fetchSingle(project.rawUrl);
-    let derivedUrlEn = project.rawUrlEn || (project.rawUrl ? (project.rawUrl.endsWith('-id.md') ? project.rawUrl.replace('-id.md', '-en.md') : project.rawUrl.replace('.md', '-en.md')) : null);
+    let derivedUrlEn = project.rawUrlEn || deriveEnUrl(project.rawUrl);
     const enData = derivedUrlEn ? await fetchSingle(derivedUrlEn) : null;
 
     if (idData) {
