@@ -434,7 +434,19 @@ function languageFileName(language) {
         'env': 'ini',
         'properties': 'ini',
         'postgres': 'pgsql',
-        'postgresql': 'pgsql'
+        'postgresql': 'pgsql',
+        'assembly': 'x86asm',
+        'nasm': 'x86asm',
+        'asm': 'x86asm',
+        'x86': 'x86asm',
+        'mysql': 'sql',
+        'sqlite': 'sql',
+        'ps1': 'powershell',
+        'pwsh': 'powershell',
+        'docker': 'dockerfile',
+        'py3': 'python',
+        'fish': 'bash',
+        'solidity': 'javascript'
     };
     return special[language] || language;
 }
@@ -455,7 +467,8 @@ async function resolveLanguage(language) {
         if (!ok) return '';
     }
 
-    return window.hljs.getLanguage(language) ? language : '';
+    if (window.hljs.getLanguage(language)) return language;
+    return window.hljs.getLanguage(file) ? file : '';
 }
 
 function openTag(element) {
