@@ -123,8 +123,32 @@ const myProjects = [
       "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/XML-External-Entity-XXE-Injection",
   },
   {
+    id: "web-cache-deception-portswigger",
+    title: "Web Cache Deception — PortSwigger Web Security Academy",
+    category: "web-security",
+    tags: ["web-cache-deception", "portswigger", "web-security"],
+    publishedDate: "2026-12-15",
+    publishedTime: "08:30",
+    rawUrl:
+      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/Web-Cache-Deception/web-cache-deception-en.md",
+    repoUrl:
+      "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/Web-Cache-Deception",
+  },
+  {
+    id: "setup-mitmproxy",
+    title: "How to Setup mitmproxy from the Terminal",
+    category: "tools",
+    tags: ["mitmproxy", "proxy", "tutorial"],
+    publishedDate: "2026-12-15",
+    publishedTime: "02:30",
+    rawUrl:
+      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/mitm-proxy/Setup-MITM-id.md",
+    repoUrl:
+      "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/mitm-proxy",
+  },
+  {
     id: "setup-burpsuite-community",
-    title: "How to Setup Burpsuite Community in Browser",
+    title: "How to Setup Burpsuite Community on Firefox",
     category: "tools",
     tags: ["burpsuite", "proxy", "tutorial"],
     publishedDate: "2026-10-29",
