@@ -111,6 +111,18 @@ const myProjects = [
       "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/Server-Side-Template-Injection-SSTI-Attacks",
   },
   {
+    id: "xml-external-entity-xxe-portswigger",
+    title: "XML External Entity (XXE) Injection — PortSwigger Web Security Academy",
+    category: "web-security",
+    tags: ["xxe", "xml-external-entity", "portswigger"],
+    publishedDate: "2026-12-14",
+    publishedTime: "08:30",
+    rawUrl:
+      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/XML-External-Entity-XXE-Injection/xxe-en.md",
+    repoUrl:
+      "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/XML-External-Entity-XXE-Injection",
+  },
+  {
     id: "setup-burpsuite-community",
     title: "How to Setup Burpsuite Community in Browser",
     category: "tools",
