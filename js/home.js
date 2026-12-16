@@ -279,6 +279,7 @@ if (name === 'home') {
                 list: document.getElementById('experienceList'),
                 merdeka: document.getElementById('merdekaDetail'),
                 lpro: document.getElementById('lproDetail'),
+                infosec: document.getElementById('infosecDetail'),
                 xcode: document.getElementById('xcodeDetail'),
                 recognition: document.getElementById('recognitionDetail'),
                 recBengkulu: document.getElementById('recBengkuluDetail'),

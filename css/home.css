@@ -342,25 +342,8 @@
             transition: color .2s;
         }
 
-        .tab::after {
-            content: "";
-            position: absolute;
-            bottom: -1px;
-            left: 0;
-            right: 0;
-            height: 2px;
-            background: var(--accent);
-            transform: scaleX(0);
-            transform-origin: left;
-            transition: transform .35s var(--ease);
-        }
-
         .tab[aria-selected="true"] {
             color: var(--text);
-        }
-
-        .tab[aria-selected="true"]::after {
-            transform: scaleX(1);
         }
 
         .tab:hover {
@@ -403,6 +386,17 @@
             color: var(--text);
             font-size: 18px;
             line-height: 1.8;
+        }
+
+        /* Tautan di dalam teks panel harus terlihat bisa diklik.
+           Links inside panel text must look clickable. */
+        .panel p a {
+            color: var(--accent);
+        }
+
+        .panel p a:hover {
+            text-decoration: underline;
+            text-underline-offset: 3px;
         }
 
         #panelProfile p {
@@ -521,6 +515,7 @@
         .experience-entry[data-open-experience="merdeka"]::before,
         .experience-entry[data-open-experience="xcode"]::before,
         .experience-entry[data-open-experience="lpro"]::before,
+        .experience-entry[data-open-experience="infosec"]::before,
         .experience-entry[data-open-experience="recognition"]::before,
         .experience-entry[data-open-community="debuglife"]::before,
         .experience-entry[data-open-community="codelines"]::before,
@@ -581,6 +576,11 @@
             background-image: url("../assets/brand/coding-ceria.jpg");
         }
 
+        .experience-entry[data-open-experience="infosec"]::before {
+            background-image: url("../assets/brand/infosec-world.svg");
+            background-size: cover;
+        }
+
         /* Dua baris motion tampil tanpa kotak: cukup gerakannya sendiri di atas
            latar halaman. kotak 42px tetap dipakai supaya rata dengan baris
            berlogo lain.
@@ -603,6 +603,7 @@
         .experience-entry[data-open-experience="merdeka"],
         .experience-entry[data-open-experience="xcode"],
         .experience-entry[data-open-experience="lpro"],
+        .experience-entry[data-open-experience="infosec"],
         .experience-entry[data-open-experience="recognition"],
         .experience-entry[data-open-community="debuglife"],
         .experience-entry[data-open-community="codelines"],
@@ -614,6 +615,7 @@
         .experience-entry[data-open-experience="merdeka"] > span:first-of-type,
         .experience-entry[data-open-experience="xcode"] > span:first-of-type,
         .experience-entry[data-open-experience="lpro"] > span:first-of-type,
+        .experience-entry[data-open-experience="infosec"] > span:first-of-type,
         .experience-entry[data-open-experience="recognition"] > span:first-of-type,
         .experience-entry[data-open-community="debuglife"] > span:first-of-type,
         .experience-entry[data-open-community="codelines"] > span:first-of-type,
