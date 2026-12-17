@@ -52,7 +52,7 @@ const myProjects = [
   },
   {
     id: "file-upload-portswigger",
-    title: "File Upload Vulnerabilities — PortSwigger Web Security Academy",
+    title: "File Uploads Vulnerabilities — PortSwigger Web Security Academy",
     category: "web-security",
     tags: ["file-upload", "webshell", "portswigger"],
     publishedDate: "2026-12-05",
