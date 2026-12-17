@@ -171,6 +171,18 @@
                                 Talks
                             </button>
 
+                            <button
+                                class="tab"
+                                id="tabDiscussion"
+                                role="tab"
+                                aria-selected="false"
+                                aria-controls="panelDiscussion"
+                                tabindex="-1"
+                                type="button"
+                            >
+                                Discuss
+                            </button>
+
                             <!-- License tab (disabled)
                             <button
                                 class="tab"
@@ -185,6 +197,48 @@
                             </button>
                             -->
                         </div>
+
+                        <!-- DISCUSSION
+                             Panel diskusi Giscus.
+                             Giscus discussion panel. Spans full grid width. -->
+                        <section
+                            class="panel"
+                            id="panelDiscussion"
+                            role="tabpanel"
+                            aria-labelledby="tabDiscussion"
+                            tabindex="0"
+                            hidden
+                            style="grid-column: 1 / -1;"
+                        >
+                            <div class="article-discussion" aria-label="Discussion">
+                                <h2 class="panel-title">
+                                    <span class="panel-primary" data-calm-text="Discussion.">Discussion.</span><br>
+                                    <span class="panel-accent" data-calm-text="Ask anything.">Ask anything.</span>
+                                </h2>
+                                <p class="entry-meta">
+                                    Ask me anything — whatever's on your mind
+                                </p>
+                                <div id="giscus-about" class="giscus">
+                                    <script
+                                        src="https://giscus.app/client.js"
+                                        data-repo="iMoon07/Penjelajah-CyberSecurity"
+                                        data-repo-id="R_kgDOTDbgbA"
+                                        data-category="Q&A"
+                                        data-category-id="DIC_kwDOTDbgbM4C_xMv"
+                                        data-mapping="specific"
+                                        data-term="About-Discussion"
+                                        data-strict="0"
+                                        data-reactions-enabled="1"
+                                        data-emit-metadata="0"
+                                        data-input-position="bottom"
+                                        data-theme="dark"
+                                        data-lang="en"
+                                        crossorigin="anonymous"
+                                        async
+                                    ></script>
+                                </div>
+                            </div>
+                        </section>
 
                         <div class="panel-viewport" id="panelViewport">
                             <!-- PROFILE
@@ -1249,6 +1303,7 @@
                                     </p>
                                 </div>
                             </section>
+
                             <!-- LICENSE
                                  License details for source code and published content. -->
                             <!--

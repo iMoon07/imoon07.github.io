@@ -356,6 +356,23 @@
             touch-action: pan-y;
         }
 
+        #panelDiscussion {
+            grid-column: 1 / -1;
+            padding: 0;
+        }
+
+        #panelDiscussion .article-discussion {
+            max-width: 100%;
+        }
+
+        #panelDiscussion .discussion-title {
+            margin-bottom: 20px;
+        }
+
+        #panelDiscussion .giscus iframe {
+            min-height: 500px;
+        }
+
         .panel.active {
             animation: slide-in .4s var(--ease) both;
         }
@@ -1236,6 +1253,21 @@
             .panel-controls {
                 margin-top: 12px;
                 padding-top: 12px;
+            }
+
+            /* Discussion panel mobile */
+            #panelDiscussion .article-discussion {
+                padding: 0 4px;
+            }
+
+            #panelDiscussion .discussion-title {
+                text-align: left;
+                font-size: 11px;
+                margin-bottom: 16px;
+            }
+
+            #panelDiscussion .giscus iframe {
+                min-height: 400px;
             }
 
             .portrait-contact {
