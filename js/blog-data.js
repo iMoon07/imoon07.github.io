@@ -136,7 +136,7 @@ const myProjects = [
   },
   {
     id: "web-cache-deception-portswigger",
-    title: "Web Cache Deception — PortSwigger Web Security Academy",
+    title: "Web Cache Deception - PortSwigger Web Security Academy",
     category: "web-security",
     tags: ["web-cache-deception", "portswigger", "web-security"],
     publishedDate: "2026-12-15",
@@ -145,6 +145,18 @@ const myProjects = [
       "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/Web-Cache-Deception/web-cache-deception-en.md",
     repoUrl:
       "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/Web-Cache-Deception",
+  },
+  {
+    id: "api-testing-portswigger",
+    title: "API Testing - PortSwigger Web Security Academy",
+    category: "web-security",
+    tags: ["api-testing", "portswigger", "web-security"],
+    publishedDate: "2026-12-18",
+    publishedTime: "08:30",
+    rawUrl:
+      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/API-Testing/api-testing-en.md",
+    repoUrl:
+      "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/API-Testing",
   },
   {
     id: "setup-mitmproxy",
