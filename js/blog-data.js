@@ -127,7 +127,7 @@ const myProjects = [
     title: "Information Disclosure — PortSwigger Web Security Academy",
     category: "web-security",
     tags: ["information-disclosure", "sensitive-data-exposure", "portswigger"],
-    publishedDate: "2026-12-08",
+    publishedDate: "2026-12-17",
     publishedTime: "08:30",
     rawUrl:
       "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/Information-Disclosure/information-disclosure-en.md",
