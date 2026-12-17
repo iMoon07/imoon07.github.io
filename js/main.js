@@ -68,7 +68,8 @@ async function fetchProjectData(project) {
             const lastModified = response.headers.get('Last-Modified');
             let date = lastModified ? new Date(lastModified).getTime() : 0;
 
-            let titleMatch = text.match(/<title>(.*?)<\/title>/i) || text.match(/^#\s+(.+)/m) || text.match(/<h1[^>]*>(.*?)<\/h1>/i);
+            let cleanedForTitle = text.replace(/```[\s\S]*?```/g, '');
+            let titleMatch = cleanedForTitle.match(/<title>(.*?)<\/title>/i) || cleanedForTitle.match(/^#\s+(.+)/m) || cleanedForTitle.match(/<h1[^>]*>(.*?)<\/h1>/i);
             let title = titleMatch ? titleMatch[1].replace(/<[^>]*>?/gm, '').trim() : "Project Security";
 
             let body = text
