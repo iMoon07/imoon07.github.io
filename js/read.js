@@ -814,8 +814,11 @@ function enhanceHeadings(root) {
     const headings = [];
     const used = new Set();
 
-    root.querySelectorAll('h1, h2, h3, h4, h5, h6').forEach(heading => {
+    const selector = 'h1, h2, h3, h4, h5, h6, details > summary';
+
+    root.querySelectorAll(selector).forEach(heading => {
         const text = heading.textContent.trim();
+        if (!text) return;
         let id = slugify(text);
         let counter = 1;
         while (used.has(id)) {
@@ -832,7 +835,11 @@ function enhanceHeadings(root) {
         anchor.innerHTML = icon('arrowRight');
         heading.insertBefore(anchor, heading.firstChild);
 
-        if (['H2', 'H3', 'H4'].includes(heading.tagName)) {
+        const isSummary = heading.tagName === 'SUMMARY';
+        if (isSummary) {
+            heading.classList.add('toc-summary');
+            headings.push({ id, text, level: 6, summary: true });
+        } else if (['H2', 'H3', 'H4'].includes(heading.tagName)) {
             headings.push({ id, text, level: Number(heading.tagName.slice(1)) });
         }
     });

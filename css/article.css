@@ -1802,6 +1802,23 @@ html {
     font-size: 12px;
 }
 
+.toc .toc-summary a {
+    padding-left: 46px;
+    font-size: 11.5px;
+    color: #7a828a;
+    font-style: italic;
+}
+
+.toc .toc-summary a:hover {
+    color: var(--text);
+}
+
+.toc .toc-summary a.is-active {
+    color: var(--accent);
+    font-style: normal;
+    font-weight: 500;
+}
+
 .toc a.is-active {
     color: var(--accent);
     border-left-color: var(--accent);
@@ -1967,6 +1984,23 @@ html {
 .toc-drawer-panel .toc-level-4 a {
     padding-left: 36px;
     font-size: 13px;
+}
+
+.toc-drawer-panel .toc-summary a {
+    padding-left: 46px;
+    font-size: 12px;
+    color: #7a828a;
+    font-style: italic;
+}
+
+.toc-drawer-panel .toc-summary a:hover {
+    color: var(--text);
+}
+
+.toc-drawer-panel .toc-summary a.is-active {
+    color: var(--accent);
+    font-style: normal;
+    font-weight: 500;
 }
 
 /* ---------------------------------------------------------------- article footer

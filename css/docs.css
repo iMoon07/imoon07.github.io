@@ -162,6 +162,8 @@ html:has(.docs-page) { scroll-padding-top: calc(var(--docs-header-h) + 16px); }
 .docs-toc .toc-list a:hover { color: var(--docs-text); background: rgba(184,205,220,.03); }
 .docs-toc .toc-list a.is-active, .docs-toc .toc-list .is-active > a { color: var(--docs-accent); border-left-color: rgba(184,205,220,.45); }
 .docs-toc .toc-level-3 a, .docs-toc .toc-list .toc-h3 a { padding-left: 22px; font-size: 12.5px; }
+.docs-toc .toc-summary a { padding-left: 46px; font-size: 11.5px; color: #7a828a; font-style: italic; }
+.docs-toc .toc-summary a:hover { color: var(--docs-text); }
 .docs-toc .toc-progress { display: none !important; }
 
 /* Inline "On this page" (mobile/tablet) — hidden on desktop */
