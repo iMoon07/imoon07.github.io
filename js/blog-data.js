@@ -123,6 +123,18 @@ const myProjects = [
       "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/XML-External-Entity-XXE-Injection",
   },
   {
+    id: "information-disclosure-portswigger",
+    title: "Information Disclosure — PortSwigger Web Security Academy",
+    category: "web-security",
+    tags: ["information-disclosure", "sensitive-data-exposure", "portswigger"],
+    publishedDate: "2026-12-08",
+    publishedTime: "08:30",
+    rawUrl:
+      "https://raw.githubusercontent.com/iMoon07/Penjelajah-CyberSecurity/main/Port-Swigger/Web-Security-Academy/Information-Disclosure/information-disclosure-en.md",
+    repoUrl:
+      "https://github.com/iMoon07/Penjelajah-CyberSecurity/tree/main/Port-Swigger/Web-Security-Academy/Information-Disclosure",
+  },
+  {
     id: "web-cache-deception-portswigger",
     title: "Web Cache Deception — PortSwigger Web Security Academy",
     category: "web-security",
